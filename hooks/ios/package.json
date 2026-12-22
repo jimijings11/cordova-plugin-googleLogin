@@ -1,6 +1,6 @@
 {
   "dependencies": {
     "xcode": "0.8.0",
-    "plist": "3.0.5"
+    "plist": "5.0.1"
   }
 }
